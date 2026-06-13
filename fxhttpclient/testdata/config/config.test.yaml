@@ -1,0 +1,7 @@
+modules:
+  log:
+    level: info
+    output: test
+  trace:
+    processor:
+      type: test
