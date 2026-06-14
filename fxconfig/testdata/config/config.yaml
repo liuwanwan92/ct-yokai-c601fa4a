@@ -1,0 +1,11 @@
+app:
+  name: default-app
+  description: default-description
+  env: dev
+  version: 0.1.0
+  debug: false
+config:
+  values:
+    string_value: default
+    int_value: 0
+  substitution: foo-${BAR}-baz

@@ -1,0 +1,146 @@
+{
+  "bootstrap-sha": "8e765d97474871ee7d5f05dd5f112fb89aec4ee7",
+  "separate-pull-requests": true,
+  "packages": {
+    "config": {
+      "release-type": "go",
+      "component": "config",
+      "tag-separator": "/"
+    },
+    "generate": {
+      "release-type": "go",
+      "component": "generate",
+      "tag-separator": "/"
+    },
+    "grpcserver": {
+      "release-type": "go",
+      "component": "grpcserver",
+      "tag-separator": "/"
+    },
+    "healthcheck": {
+      "release-type": "go",
+      "component": "healthcheck",
+      "tag-separator": "/"
+    },
+    "httpclient": {
+      "release-type": "go",
+      "component": "httpclient",
+      "tag-separator": "/"
+    },
+    "httpserver": {
+      "release-type": "go",
+      "component": "httpserver",
+      "tag-separator": "/"
+    },
+    "log": {
+      "release-type": "go",
+      "component": "log",
+      "tag-separator": "/"
+    },
+    "orm": {
+      "release-type": "go",
+      "component": "orm",
+      "tag-separator": "/"
+    },
+    "sql": {
+      "release-type": "go",
+      "component": "sql",
+      "tag-separator": "/"
+    },
+    "trace": {
+      "release-type": "go",
+      "component": "trace",
+      "tag-separator": "/"
+    },
+    "worker": {
+      "release-type": "go",
+      "component": "worker",
+      "tag-separator": "/"
+    },
+    "fxclock": {
+      "release-type": "go",
+      "component": "fxclock",
+      "tag-separator": "/"
+    },
+    "fxcore": {
+      "release-type": "go",
+      "component": "fxcore",
+      "tag-separator": "/"
+    },
+    "fxconfig": {
+      "release-type": "go",
+      "component": "fxconfig",
+      "tag-separator": "/"
+    },
+    "fxcron": {
+      "release-type": "go",
+      "component": "fxcron",
+      "tag-separator": "/"
+    },
+    "fxgenerate": {
+      "release-type": "go",
+      "component": "fxgenerate",
+      "tag-separator": "/"
+    },
+    "fxgrpcserver": {
+      "release-type": "go",
+      "component": "fxgrpcserver",
+      "tag-separator": "/"
+    },
+    "fxhealthcheck": {
+      "release-type": "go",
+      "component": "fxhealthcheck",
+      "tag-separator": "/"
+    },
+    "fxhttpclient": {
+      "release-type": "go",
+      "component": "fxhttpclient",
+      "tag-separator": "/"
+    },
+    "fxhttpserver": {
+      "release-type": "go",
+      "component": "fxhttpserver",
+      "tag-separator": "/"
+    },
+    "fxlog": {
+      "release-type": "go",
+      "component": "fxlog",
+      "tag-separator": "/"
+    },
+    "fxmcpserver": {
+      "release-type": "go",
+      "component": "fxmcpserver",
+      "tag-separator": "/"
+    },
+    "fxmetrics": {
+      "release-type": "go",
+      "component": "fxmetrics",
+      "tag-separator": "/"
+    },
+    "fxorm": {
+      "release-type": "go",
+      "component": "fxorm",
+      "tag-separator": "/"
+    },
+    "fxsql": {
+      "release-type": "go",
+      "component": "fxsql",
+      "tag-separator": "/"
+    },
+    "fxtrace": {
+      "release-type": "go",
+      "component": "fxtrace",
+      "tag-separator": "/"
+    },
+    "fxvalidator": {
+      "release-type": "go",
+      "component": "fxvalidator",
+      "tag-separator": "/"
+    },
+    "fxworker": {
+      "release-type": "go",
+      "component": "fxworker",
+      "tag-separator": "/"
+    }
+  }
+}
