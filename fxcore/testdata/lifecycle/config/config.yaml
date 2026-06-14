@@ -1,0 +1,71 @@
+app:
+  name: lifecycle-test
+  env: dev
+  version: 0.1.0
+  debug: true
+modules:
+  log:
+    level: debug
+    output: test
+  trace:
+    processor:
+      type: test
+  core:
+    server:
+      expose: true
+      address: ":18081"
+      healthcheck:
+        startup:
+          expose: true
+        liveness:
+          expose: true
+        readiness:
+          expose: true
+      debug:
+        config:
+          expose: false
+        pprof:
+          expose: false
+        routes:
+          expose: false
+        stats:
+          expose: false
+        build:
+          expose: false
+        modules:
+          expose: false
+      tasks:
+        expose: false
+      metrics:
+        expose: false
+        collect:
+          enabled: false
+  cron:
+    scheduler:
+      seconds: true
+      concurrency:
+        limit:
+          enabled: false
+      stop:
+        timeout: 3s
+    jobs:
+      execution:
+        start:
+          immediately: false
+        limit:
+          enabled: false
+      singleton:
+        enabled: false
+    log:
+      enabled: true
+    trace:
+      enabled: false
+    metrics:
+      collect:
+        enabled: false
+  worker:
+    defer: 0
+    attempts: 1
+    metrics:
+      collect:
+        enabled: false

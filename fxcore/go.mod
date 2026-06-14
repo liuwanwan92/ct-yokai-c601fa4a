@@ -5,17 +5,21 @@ go 1.20
 require (
 	github.com/ankorstore/yokai/config v1.5.0
 	github.com/ankorstore/yokai/fxconfig v1.3.0
+	github.com/ankorstore/yokai/fxcron v1.2.0
 	github.com/ankorstore/yokai/fxgenerate v1.3.0
 	github.com/ankorstore/yokai/fxhealthcheck v1.1.0
 	github.com/ankorstore/yokai/fxlog v1.1.0
 	github.com/ankorstore/yokai/fxmetrics v1.2.0
 	github.com/ankorstore/yokai/fxtrace v1.2.0
+	github.com/ankorstore/yokai/fxworker v1.2.0
 	github.com/ankorstore/yokai/generate v1.3.0
 	github.com/ankorstore/yokai/healthcheck v1.1.0
 	github.com/ankorstore/yokai/httpserver v1.6.0
 	github.com/ankorstore/yokai/log v1.2.0
 	github.com/ankorstore/yokai/trace v1.4.0
+	github.com/ankorstore/yokai/worker v1.3.0
 	github.com/arl/statsviz v0.6.0
+	github.com/go-co-op/gocron/v2 v2.2.4
 	github.com/labstack/echo/v4 v4.13.3
 	github.com/labstack/gommon v0.4.2
 	github.com/prometheus/client_golang v1.20.5
